@@ -1,7 +1,23 @@
-name: corner-shape
-description: "The `corner-shape` CSS property sets the shape of an element's corners when using `border-radius`, allowing for shapes other than rounded corners. For example, `corner-shape: squircle` is a shape in between a square and rounded corner."
+name: Corner shaping
+description: >
+  The `corner-shape` CSS property and many related corner shaping properties set the shape of an element's corners when using `border-radius`, allowing for shapes other than rounded corners.
+  For example, `corner-shape: squircle` is a shape in between a square and rounded corner."
 spec: https://drafts.csswg.org/css-borders-4/#corner-shaping
 compat_features:
+  - css.properties.corner
+  - css.properties.corner.bevel
+  - css.properties.corner.notch
+  - css.properties.corner.round
+  - css.properties.corner.scoop
+  - css.properties.corner.square
+  - css.properties.corner.squircle
+  - css.properties.corner-block-end
+  - css.properties.corner-block-end.bevel
+  - css.properties.corner-block-end.notch
+  - css.properties.corner-block-end.round
+  - css.properties.corner-block-end.scoop
+  - css.properties.corner-block-end.square
+  - css.properties.corner-block-end.squircle
   - css.properties.corner-block-end-shape
   - css.properties.corner-block-end-shape.bevel
   - css.properties.corner-block-end-shape.notch
@@ -9,6 +25,13 @@ compat_features:
   - css.properties.corner-block-end-shape.scoop
   - css.properties.corner-block-end-shape.square
   - css.properties.corner-block-end-shape.squircle
+  - css.properties.corner-block-start
+  - css.properties.corner-block-start.bevel
+  - css.properties.corner-block-start.notch
+  - css.properties.corner-block-start.round
+  - css.properties.corner-block-start.scoop
+  - css.properties.corner-block-start.square
+  - css.properties.corner-block-start.squircle
   - css.properties.corner-block-start-shape
   - css.properties.corner-block-start-shape.bevel
   - css.properties.corner-block-start-shape.notch
@@ -16,6 +39,20 @@ compat_features:
   - css.properties.corner-block-start-shape.scoop
   - css.properties.corner-block-start-shape.square
   - css.properties.corner-block-start-shape.squircle
+  - css.properties.corner-bottom
+  - css.properties.corner-bottom.bevel
+  - css.properties.corner-bottom.notch
+  - css.properties.corner-bottom.round
+  - css.properties.corner-bottom.scoop
+  - css.properties.corner-bottom.square
+  - css.properties.corner-bottom.squircle
+  - css.properties.corner-bottom-left
+  - css.properties.corner-bottom-left.bevel
+  - css.properties.corner-bottom-left.notch
+  - css.properties.corner-bottom-left.round
+  - css.properties.corner-bottom-left.scoop
+  - css.properties.corner-bottom-left.square
+  - css.properties.corner-bottom-left.squircle
   - css.properties.corner-bottom-left-shape
   - css.properties.corner-bottom-left-shape.bevel
   - css.properties.corner-bottom-left-shape.notch
@@ -23,6 +60,13 @@ compat_features:
   - css.properties.corner-bottom-left-shape.scoop
   - css.properties.corner-bottom-left-shape.square
   - css.properties.corner-bottom-left-shape.squircle
+  - css.properties.corner-bottom-right
+  - css.properties.corner-bottom-right.bevel
+  - css.properties.corner-bottom-right.notch
+  - css.properties.corner-bottom-right.round
+  - css.properties.corner-bottom-right.scoop
+  - css.properties.corner-bottom-right.square
+  - css.properties.corner-bottom-right.squircle
   - css.properties.corner-bottom-right-shape
   - css.properties.corner-bottom-right-shape.bevel
   - css.properties.corner-bottom-right-shape.notch
@@ -37,6 +81,13 @@ compat_features:
   - css.properties.corner-bottom-shape.scoop
   - css.properties.corner-bottom-shape.square
   - css.properties.corner-bottom-shape.squircle
+  - css.properties.corner-end-end
+  - css.properties.corner-end-end.bevel
+  - css.properties.corner-end-end.notch
+  - css.properties.corner-end-end.round
+  - css.properties.corner-end-end.scoop
+  - css.properties.corner-end-end.square
+  - css.properties.corner-end-end.squircle
   - css.properties.corner-end-end-shape
   - css.properties.corner-end-end-shape.bevel
   - css.properties.corner-end-end-shape.notch
@@ -44,6 +95,13 @@ compat_features:
   - css.properties.corner-end-end-shape.scoop
   - css.properties.corner-end-end-shape.square
   - css.properties.corner-end-end-shape.squircle
+  - css.properties.corner-end-start
+  - css.properties.corner-end-start.bevel
+  - css.properties.corner-end-start.notch
+  - css.properties.corner-end-start.round
+  - css.properties.corner-end-start.scoop
+  - css.properties.corner-end-start.square
+  - css.properties.corner-end-start.squircle
   - css.properties.corner-end-start-shape
   - css.properties.corner-end-start-shape.bevel
   - css.properties.corner-end-start-shape.notch
@@ -51,6 +109,20 @@ compat_features:
   - css.properties.corner-end-start-shape.scoop
   - css.properties.corner-end-start-shape.square
   - css.properties.corner-end-start-shape.squircle
+  - css.properties.corner-inline-end
+  - css.properties.corner-inline-end.bevel
+  - css.properties.corner-inline-end.notch
+  - css.properties.corner-inline-end.round
+  - css.properties.corner-inline-end.scoop
+  - css.properties.corner-inline-end.square
+  - css.properties.corner-inline-end.squircle
+  - css.properties.corner-inline-start
+  - css.properties.corner-inline-start.bevel
+  - css.properties.corner-inline-start.notch
+  - css.properties.corner-inline-start.round
+  - css.properties.corner-inline-start.scoop
+  - css.properties.corner-inline-start.square
+  - css.properties.corner-inline-start.squircle
   - css.properties.corner-inline-end-shape
   - css.properties.corner-inline-end-shape.bevel
   - css.properties.corner-inline-end-shape.notch
@@ -65,6 +137,13 @@ compat_features:
   - css.properties.corner-inline-start-shape.scoop
   - css.properties.corner-inline-start-shape.square
   - css.properties.corner-inline-start-shape.squircle
+  - css.properties.corner-left
+  - css.properties.corner-left.bevel
+  - css.properties.corner-left.notch
+  - css.properties.corner-left.round
+  - css.properties.corner-left.scoop
+  - css.properties.corner-left.square
+  - css.properties.corner-left.squircle
   - css.properties.corner-left-shape
   - css.properties.corner-left-shape.bevel
   - css.properties.corner-left-shape.notch
@@ -72,6 +151,13 @@ compat_features:
   - css.properties.corner-left-shape.scoop
   - css.properties.corner-left-shape.square
   - css.properties.corner-left-shape.squircle
+  - css.properties.corner-right
+  - css.properties.corner-right.bevel
+  - css.properties.corner-right.notch
+  - css.properties.corner-right.round
+  - css.properties.corner-right.scoop
+  - css.properties.corner-right.square
+  - css.properties.corner-right.squircle
   - css.properties.corner-right-shape
   - css.properties.corner-right-shape.bevel
   - css.properties.corner-right-shape.notch
@@ -86,6 +172,13 @@ compat_features:
   - css.properties.corner-shape.scoop
   - css.properties.corner-shape.square
   - css.properties.corner-shape.squircle
+  - css.properties.corner-start-end
+  - css.properties.corner-start-end.bevel
+  - css.properties.corner-start-end.notch
+  - css.properties.corner-start-end.round
+  - css.properties.corner-start-end.scoop
+  - css.properties.corner-start-end.square
+  - css.properties.corner-start-end.squircle
   - css.properties.corner-start-end-shape
   - css.properties.corner-start-end-shape.bevel
   - css.properties.corner-start-end-shape.notch
@@ -93,6 +186,13 @@ compat_features:
   - css.properties.corner-start-end-shape.scoop
   - css.properties.corner-start-end-shape.square
   - css.properties.corner-start-end-shape.squircle
+  - css.properties.corner-start-start
+  - css.properties.corner-start-start.bevel
+  - css.properties.corner-start-start.notch
+  - css.properties.corner-start-start.round
+  - css.properties.corner-start-start.scoop
+  - css.properties.corner-start-start.square
+  - css.properties.corner-start-start.squircle
   - css.properties.corner-start-start-shape
   - css.properties.corner-start-start-shape.bevel
   - css.properties.corner-start-start-shape.notch
@@ -100,6 +200,20 @@ compat_features:
   - css.properties.corner-start-start-shape.scoop
   - css.properties.corner-start-start-shape.square
   - css.properties.corner-start-start-shape.squircle
+  - css.properties.corner-top
+  - css.properties.corner-top.bevel
+  - css.properties.corner-top.notch
+  - css.properties.corner-top.round
+  - css.properties.corner-top.scoop
+  - css.properties.corner-top.square
+  - css.properties.corner-top.squircle
+  - css.properties.corner-top-left
+  - css.properties.corner-top-left.bevel
+  - css.properties.corner-top-left.notch
+  - css.properties.corner-top-left.round
+  - css.properties.corner-top-left.scoop
+  - css.properties.corner-top-left.square
+  - css.properties.corner-top-left.squircle
   - css.properties.corner-top-left-shape
   - css.properties.corner-top-left-shape.bevel
   - css.properties.corner-top-left-shape.notch
@@ -107,6 +221,13 @@ compat_features:
   - css.properties.corner-top-left-shape.scoop
   - css.properties.corner-top-left-shape.square
   - css.properties.corner-top-left-shape.squircle
+  - css.properties.corner-top-right
+  - css.properties.corner-top-right.bevel
+  - css.properties.corner-top-right.notch
+  - css.properties.corner-top-right.round
+  - css.properties.corner-top-right.scoop
+  - css.properties.corner-top-right.square
+  - css.properties.corner-top-right.squircle
   - css.properties.corner-top-right-shape
   - css.properties.corner-top-right-shape.bevel
   - css.properties.corner-top-right-shape.notch
